@@ -1,0 +1,6 @@
+{
+  "name": "IMRAN AI",
+  "description": "Premium world-class futuristic 3D AI landing and interactive web application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
